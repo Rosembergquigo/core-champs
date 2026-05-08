@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "empresas",
+  "info": {
+    "singularName": "empresa",
+    "pluralName": "empresas",
+    "displayName": "Empresa"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "Slug": {
+      "type": "uid",
+      "targetField": "nombre"
+    },
+    "Plan": {
+      "type": "enumeration",
+      "enum": [
+        "Básico",
+        "Premum",
+        "Enterprise"
+      ]
+    },
+    "Nit": {
+      "type": "string"
+    },
+    "torneos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::torneo.torneo",
+      "mappedBy": "empresa"
+    }
+  }
+}

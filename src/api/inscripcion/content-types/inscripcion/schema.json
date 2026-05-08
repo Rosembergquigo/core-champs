@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "inscripcions",
+  "info": {
+    "singularName": "inscripcion",
+    "pluralName": "inscripcions",
+    "displayName": "Inscripcion"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "inscripcions"
+    },
+    "torneo": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::torneo.torneo",
+      "inversedBy": "inscripcions"
+    },
+    "dorsal": {
+      "type": "integer"
+    },
+    "pago_inscripcion": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_deportes_reglas_de_tenis",
+  "info": {
+    "displayName": "Reglas de Tenis"
+  },
+  "options": {},
+  "attributes": {
+    "Cantidad_de_Sets": {
+      "type": "integer"
+    },
+    "Tipo_superficie": {
+      "type": "enumeration",
+      "enum": [
+        "Arcilla",
+        "Pista",
+        "Hierba"
+      ]
+    }
+  },
+  "config": {}
+}

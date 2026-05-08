@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_deportes_reglas_de_futbols",
+  "info": {
+    "displayName": "Reglas de Futbol"
+  },
+  "options": {},
+  "attributes": {
+    "Tiempos_de_juego": {
+      "type": "integer"
+    },
+    "Duracion_de_tiempo": {
+      "type": "integer"
+    },
+    "cambios_jugadores": {
+      "type": "integer"
+    },
+    "Tipo_superficie": {
+      "type": "enumeration",
+      "enum": [
+        "Hierba",
+        "Madera",
+        "Pista",
+        "Artificial"
+      ]
+    }
+  },
+  "config": {}
+}
